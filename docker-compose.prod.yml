@@ -1,0 +1,10 @@
+# Override example for production host (Coolify manages env vars; use this with docker compose -f docker-compose.yml -f docker-compose.prod.yml up)
+services:
+  backend:
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+
+  frontend:
+    build:
+      args:
+        VITE_API_URL: https://api.tudominio.com

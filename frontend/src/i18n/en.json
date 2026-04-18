@@ -1,0 +1,22 @@
+{
+  "nav.home": "Home",
+  "nav.projects": "Projects",
+  "nav.blog": "Blog",
+  "nav.contact": "Contact",
+  "nav.admin": "Admin",
+  "hero.cta.projects": "View projects",
+  "hero.cta.contact": "Get in touch",
+  "hero.scroll": "Scroll",
+  "about.title": "About",
+  "about.cv": "Download CV",
+  "skills.title": "Skills",
+  "projects.title": "Projects",
+  "experience.title": "Experience",
+  "blog.title": "Blog",
+  "testimonials.title": "Testimonials",
+  "contact.title": "Contact",
+  "contact.send": "Send",
+  "contact.success": "Message sent!",
+  "contact.error": "Could not send. Try again.",
+  "footer.rights": "All rights reserved."
+}

@@ -1,0 +1,29 @@
+# Dependencies & build
+node_modules/
+frontend/dist/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Local env (keep .env.example)
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# IDE / OS
+.idea/
+.vs/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+npm-debug.log*
+.turbo/
+
+# Test / coverage
+TestResults/
+coverage/
